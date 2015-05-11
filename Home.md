@@ -39,6 +39,7 @@ By this project we will create a system that links the food providers and consum
 ## Diagrams ##
 * [Class Diagrams](ClassDiagrams)
 * [Sequence Diagrams](SequenceDiagrams)
+* [Activity Diagram](ActivityDiagram)
 
 ## Test Cases ##
 * [Test Cases](TestCases)
