@@ -16,6 +16,10 @@
 
 ![http://i.imgur.com/79lHD7E.png](http://i.imgur.com/79lHD7E.png)
 
+## 5. Sequence diagram of "Registration" use case ##
+
+![http://i.imgur.com/cdKSveb.jpg]
+
 ## 6. Sequence diagram of "Advanced Search" use case ##
 
 ![http://i.imgur.com/31GgSdB.jpg](http://i.imgur.com/31GgSdB.jpg)
