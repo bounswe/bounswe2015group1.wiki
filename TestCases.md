@@ -30,7 +30,7 @@
 
 
 **Postconditions:**
-  * User will receive notifications if someone follows him/her or likes his/her post and user will be notified if someone makes a comment to his/her post.
+  * Comment is successfully added.
 
 
 ---
