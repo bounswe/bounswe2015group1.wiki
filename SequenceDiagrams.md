@@ -18,7 +18,7 @@
 
 ## 5. Sequence diagram of "Registration" use case ##
 
-![http://i.imgur.com/cdKSveb.jpg]
+![http://i.imgur.com/cdKSveb.jpg](http://i.imgur.com/cdKSveb.jpg)
 
 ## 6. Sequence diagram of "Advanced Search" use case ##
 
