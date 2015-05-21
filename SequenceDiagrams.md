@@ -22,7 +22,7 @@
 
 ## 7. Sequence diagram of "Activity Feed" use case ##
 
-![http://i.imgur.com/MEyt3aZ.jpg](http://i.imgur.com/MEyt3aZ.jpg)
+![http://i.imgur.com/nBmpOno.jpg](http://i.imgur.com/nBmpOno.jpg)
 
 ## 8-9. Sequence diagrams of "Rate/Comment a Meal" and "Like/Dislike/Report a comment" use cases ##
 
