@@ -22,6 +22,8 @@ There are 2 types of users in our application food providers and food consumers.
   * Sharing their experience with a particular food to provide information for the food provider and the consumers.
   * Getting a chance to share their own recipes and displaying them on the application   with the ingredients they contain. Nutritional values it includes will be calculated by the application.
 
+Environment is used as a mobile application for Android and web application.
+
 ## 3. Competing software ##
 
 _In Turkey_;
