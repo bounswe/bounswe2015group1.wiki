@@ -20,7 +20,7 @@
 
 ![http://i.imgur.com/31GgSdB.jpg](http://i.imgur.com/31GgSdB.jpg)
 
-## 7. Sequence diagram of "Activity Feed" use case ##
+## 7. Sequence diagram of "Activity Feed" and "Recommended" use case ##
 
 ![http://i.imgur.com/nBmpOno.jpg](http://i.imgur.com/nBmpOno.jpg)
 
