@@ -178,3 +178,15 @@
     1. User fills the report form and clicks "Send".
   * **Postconditions:**
     1. The content that has too much reports is removed from the comments section.
+
+# USE CASE #13 #
+
+  * **Name:** Recommendation
+  * **Actors:** Registered Users
+  * **Goal :** To see the latest recommendations based on user preferences and restrictions
+  * **Preconditions:**
+    1. To be logged in.
+    1. The users' preferences and restrictions must be clear
+  * **Steps:**
+  * **Postconditions:**
+    1. User will see the latest recommendations on the main page
