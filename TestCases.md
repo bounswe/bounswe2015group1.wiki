@@ -2,30 +2,31 @@
 
 **Test Priority:** 9/10
 
-**Test Title:** Verify that user can get notification
+**Test Title:** Verify that user can comment
 
-**Description:** Test that user can get notification
+**Description:** Test that user can can comment on a recipe
 
-**Module Name:** Notification
+**Module Name:** Comment Module
 
 **Test Designed by:** [Çağla Balçık](CaglaBalcik)
 
-**Test Designed date:** 29.03.2015
+**Test Designed date:** 21.05.2015
 
 **Test Executed by:** N/A
 
 **Test Execution date:** N/A
 
-**Requirements Tested:** 1.1.6.7
+**Requirements Tested:** 1.1.6.3
 
 **Preconditions:**
-  * To be a registered user of the system.
+  * To be a registered user of the system. 
+  * To have an added recipe of the "Karnıyarık"
 
 | Step | Test Steps | Test Data | Expected Result | Actual Result | Status | Notes |
 |:-----|:-----------|:----------|:----------------|:--------------|:-------|:------|
 | 1 | Go to main page  | MainPageURL | See homepage for the user and a menu at the top | -- | -- | -- |
-| 2 | Click on Settings  | SettingsPageURL | See the settings page of the registered user. | -- | -- | -- |
-| 3 |Click on Add Menu  | SettingsPageURL | See the page which has the notifications turned on. | -- | -- | -- |
+| 2 | Click on Recipe  | RecipePageURL = Karnıyarık Recipe URL  | See the recipe of karnıyarık | -- | -- | -- |
+| 3 |Click on Add Comment  | Comment = Rezil bir tarif | Comment is added | -- | -- | -- |
 
 
 **Postconditions:**
