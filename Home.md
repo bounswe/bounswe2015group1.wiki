@@ -55,7 +55,7 @@ By this project we will create a system that links the food providers and consum
 * [Görkem Önder](GorkemOnder)
 * [Mert Tiftikçi](MertTiftikci)
 * [Mehmet Alper Yayıkçı](MehmetAlperYayikci)
-* [Akın Toksan]
+* [Akın Toksan](AkinToksan)
 
 ## Meetings ##
 ### 352 Meetings ###
@@ -65,5 +65,8 @@ By this project we will create a system that links the food providers and consum
 * [5th March Customer Meeting](CustomerMeetMarch5th)
 * [11th March Meeting](11thMarchMeeting)
 * [26th March Customer Meeting](26thMarchCustomerMeeting)
+
 ### 451 Meetings ###
+* 5th October Meeting
+
 **Communicator of the team:** [Çağla Balçık](CaglaBalcik)
