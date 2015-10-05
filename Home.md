@@ -45,7 +45,7 @@ By this project we will create a system that links the food providers and consum
 * [Test Cases](TestCases)
 
 ## Team Members ##
-* [Harun Acar](HarunAcar)
+
 * [Çağla Balçık](CaglaBalcik)
 * [Arda Çınar](ArdaCinar)
 * [Mustafa Efendioğlu](MustafaEfendioglu)
@@ -53,9 +53,9 @@ By this project we will create a system that links the food providers and consum
 * [Alp Hekimoğlu](AlpHekimoglu)
 * [Onur Musaoğlu](OnurMusaoglu)
 * [Görkem Önder](GorkemOnder)
-* [Pınar Sığın](PinarSigin)
 * [Mert Tiftikçi](MertTiftikci)
 * [Mehmet Alper Yayıkçı](MehmetAlperYayikci)
+* Akın Toksan
 
 ## Meetings ##
 * [5th April Meeting](5thAprilMeeting)
