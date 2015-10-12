@@ -1,17 +1,15 @@
 # Web Mockups #
 
-## Login Page ##
+## Login/Main Page ##
 <a href="http://imgur.com/Ij3VYoc"><img src="http://i.imgur.com/Ij3VYoc.png" title="source: imgur.com" /></a>
-![http://i.gyazo.com/5ae36c5971ab61f549ee2e3b80dadc6e.png](http://i.gyazo.com/5ae36c5971ab61f549ee2e3b80dadc6e.png)
+
 
 ## Sign Up Page ##
-![http://i.gyazo.com/a29dd008603ff6f504948087d95ceaec.png](http://i.gyazo.com/a29dd008603ff6f504948087d95ceaec.png)
+<a href="http://imgur.com/SmXQ3wI"><img src="http://i.imgur.com/SmXQ3wI.png" title="source: imgur.com" /></a>
 
-## Main Page ##
-![http://i.gyazo.com/c1d79985810d33d6eb9cecb22136fb20.png](http://i.gyazo.com/c1d79985810d33d6eb9cecb22136fb20.png)
 
 ## My Profile ##
-![http://i.gyazo.com/db2808c544f1f5ff1515f1e4fad9197b.png](http://i.gyazo.com/db2808c544f1f5ff1515f1e4fad9197b.png)
+<a href="http://imgur.com/OsKYEk7"><img src="http://i.imgur.com/OsKYEk7.png" title="source: imgur.com" /></a>
 
 ## Recipe ##
 ![http://i.gyazo.com/8a86d4ce3baf15073b1a49d50931f109.png](http://i.gyazo.com/8a86d4ce3baf15073b1a49d50931f109.png)
