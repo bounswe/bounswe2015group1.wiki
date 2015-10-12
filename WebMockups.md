@@ -1,6 +1,7 @@
 # Web Mockups #
 
 ## Login Page ##
+<a href="http://imgur.com/Ij3VYoc"><img src="http://i.imgur.com/Ij3VYoc.png" title="source: imgur.com" /></a>
 ![http://i.gyazo.com/5ae36c5971ab61f549ee2e3b80dadc6e.png](http://i.gyazo.com/5ae36c5971ab61f549ee2e3b80dadc6e.png)
 
 ## Sign Up Page ##
