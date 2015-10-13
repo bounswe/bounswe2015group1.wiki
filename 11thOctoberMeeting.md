@@ -6,12 +6,10 @@ Also we divided the tasks among us to carry out the process easier.
 ## Attendance ##
 
 * [Çağla Balçık](CaglaBalcik)
-* []()
-* []()
-* []()
-* []()
-Çağla Balçık
-Mustafa Efendioğlu
-Alper Yayıkçı
-Akın Toksan
-Mert Tiftikçi
+* [Onur Musaoğlu](OnurMusaoglu)
+* [Mustafa Efendioğlu]()
+* [Alper Yayıkçı]()
+* [Mert Tiftikçi]()
+* [Akın Toksan](AkinToksan)
+
+
