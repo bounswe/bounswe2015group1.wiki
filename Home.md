@@ -68,5 +68,6 @@ By this project we will create a system that links the food providers and consum
 
 ### 451 Meetings ###
 * [5th October Meeting](5thOctoberMeeting)
+* [11th October Meeting](11thOctoberMeeting)
 
 **Communicator of the team:** [Çağla Balçık](CaglaBalcik)
