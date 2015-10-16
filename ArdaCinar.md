@@ -9,5 +9,5 @@
 * I like cooking but mostly too lazy to do it.
 
 # Contact #
-* arda.cinar `[at]` boun.edu.tr
-* arda `[at]` cinar.be
+* arda.cinar [:horse:] boun.edu.tr
+* arda [:horse:] cinar.be
