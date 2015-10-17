@@ -17,7 +17,7 @@ By this project we will create a system that links the food providers and consum
   * To provide helpful information about the food that providers serve, helping them to construct recipes and menus.
 
 ## Project Plan ##
-* [Updated Project Plan](https://github.com/bounswe/bounswe2015group1/blob/master/cmpe352/ProjectPlanning.pdf)
+* [Updated Project Plan](ProjectPlan)
 
 ## Research Topics ##
 * [Building Android Application](BuildingAndroidApplication)
