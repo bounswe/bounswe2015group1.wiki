@@ -1,0 +1,1 @@
+Here is the [link](https://github.com/bounswe/bounswe2015group1/blob/master/cmpe352/ProjectPlanning.pdf) for the updated Project Plan of Group 1.
