@@ -44,6 +44,10 @@ By this project we will create a system that links the food providers and consum
 ## Test Cases ##
 * [Test Cases](TestCases)
 
+## Project Plan ##
+* [Updated Project Plan](ProjectPlan)
+
+
 ## Team Members ##
 
 * [Çağla Balçık](CaglaBalcik)
