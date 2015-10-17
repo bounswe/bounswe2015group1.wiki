@@ -45,7 +45,7 @@ By this project we will create a system that links the food providers and consum
 * [Test Cases](TestCases)
 
 ## Project Plan ##
-* [Updated Project Plan](ProjectPlan)
+* [Updated Project Plan](https://github.com/bounswe/bounswe2015group1/blob/master/cmpe352/ProjectPlanning.pdf)
 
 
 ## Team Members ##
