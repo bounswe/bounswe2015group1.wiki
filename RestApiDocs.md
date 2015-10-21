@@ -18,3 +18,32 @@ returns a list of user objects as defined above.
 `POST /api/user`
 
 The post body should contain a user object in JSON format as described above (including password, but not including id, which will be auto-generated). The response is the saved user object, that includes the auto-generated id.
+
+## Session Management (Login/Logout)
+
+An Access Token object is used for authenticating a user with the API. Its fields are:
+
+* accessToken : UUID String
+* userId : Integer
+* creationTime : DateTime (unix timestamp in milliseconds)
+* lastAccessTime : DateTime (unix timestamp in milliseconds)
+
+To get an access token, you need to send a post request to the login API call.
+
+### Login 
+
+`POST /api/session/login`
+
+Its input (post body) is a JSON object with e-mail and password fields. It will return an access token object if login is successful, or will return a 401 Unauthorized response if email and/or password is incorrect
+
+### Logout
+
+`POST /api/session/logout`
+
+This API call doesn't take any input but the authorization header. It will invalidate the access token and return an empty response if logout is successful, or will return a 401 Unauthorized response if the token is already invalid
+
+### Access Token Usage
+
+To authenticate for the API, you need to get an access token with the login API call. The accessToken field of the object is the token you'll use for authentication.
+
+You need to set the HTTP "Authorization" header to "Bearer <your access token>" for authentication.
