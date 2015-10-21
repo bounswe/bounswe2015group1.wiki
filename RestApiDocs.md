@@ -46,4 +46,4 @@ This API call doesn't take any input but the authorization header. It will inval
 
 To authenticate for the API, you need to get an access token with the login API call. The accessToken field of the object is the token you'll use for authentication.
 
-You need to set the HTTP "Authorization" header to "Bearer <your access token>" for authentication.
+You need to set the HTTP `Authorization` header to `Bearer <your access token>` for authentication.
