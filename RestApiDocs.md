@@ -19,6 +19,12 @@ returns a list of user objects as defined above.
 
 The post body should contain a user object in JSON format as described above (including password, but not including id, which will be auto-generated). The response is the saved user object, that includes the auto-generated id.
 
+### Get a user's profile info
+
+`GET /api/user/{userId}`
+
+This will return a user object in JSON format or a 404 Not Found response if no user with that id exists.
+
 ## Session Management (Login/Logout)
 
 An Access Token object is used for authenticating a user with the API. Its fields are:
