@@ -5,7 +5,8 @@
 By this project we will create a system that links the food providers and consumers of food based on healthy data.
 
 ## Project Plan !!!!!!UPDATED!!!!!!##
-* [Updated Project Plan](ProjectPlan)
+  * [Updated Project Plan](ProjectPlan)
+
 ## About ##
 
   * Understanding the food we eat.
