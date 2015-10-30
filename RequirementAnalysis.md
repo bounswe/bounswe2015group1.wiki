@@ -41,11 +41,10 @@ This project is a web and android client awareness tool that aims to help its us
   * 1.1.4.1.3 Results that have higher rate and users favorites according to previous actions will be shown in higher positions.
   * 1.1.4.1.4 Results that esteemed to be harmful will be shown with warnings on it.
 
-#### 1.1.5 Advanced (Semantic) Search ####
+#### 1.1.5 Advanced Search ####
 * 1.1.5.1 Users shall be able to search recipes via the advanced search feature
 * 1.1.5.2 The advanced search results shall be filterable by contents, semantic tags and location
-* 1.1.5.3 The results shall include recipes, ingredients and restaurants that are semantically related to the search query via semantic tagging.
-* 1.1.5.4 The results shall be ordered by semantic relevance, previous ratings by the user and location.
+* 1.1.5.3 The results shall be ordered by semantic relevance, previous ratings by the user and location.
 
 #### 1.1.6 Social Network ####
 * 1.1.6.1 Users shall be able to follow other users and also providers.
@@ -59,6 +58,12 @@ This project is a web and android client awareness tool that aims to help its us
 * 1.1.7.1 Both application and web interface shall be open for guests.
 * 1.1.7.2 Guests shall be able to search and examine recipes and public profiles but not interact with them.
 * 1.1.7.3 Guest should not be able to use the advanced search system.
+
+#### 1.1.8 Semantic Search ####
+* 1.1.8.1 The results of the advanced search shall include recipes, ingredients and restaurants that are semantically related to the search query via semantic tagging.
+
+#### 1.1.9 Recommendations ####
+* 1.1.9.1 Users shall be recommended food according to their most frequently searched food and nutrition preferences on their profiles.
 
 ### 1.2 System Requirements ###
 
