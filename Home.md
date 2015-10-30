@@ -1,11 +1,11 @@
 ![http://www.cbc.ca/newsblogs/yourcommunity/foodporn-584.jpg](http://www.cbc.ca/newsblogs/yourcommunity/foodporn-584.jpg)
 
-# We Are What We Eat! #
+# MAMA #
 
 By this project we will create a system that links the food providers and consumers of food based on healthy data.
 
-## Project Plan !!!!!!UPDATED!!!!!!##
-  * [Updated Project Plan](ProjectPlan)
+## Project Plan ##
+  * [Project Plan](ProjectPlan)
 
 ## About ##
 
