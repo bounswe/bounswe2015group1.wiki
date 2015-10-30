@@ -3,5 +3,6 @@ About:
 
 Place:
  * ETA A2
+
 Attendance:
  * All members
