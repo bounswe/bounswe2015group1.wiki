@@ -59,7 +59,7 @@ This project is a web and android client awareness tool that aims to help its us
 * 1.1.7.2 Guests shall be able to search and examine recipes and public profiles but not interact with them.
 * 1.1.7.3 Guest should not be able to use the advanced search system.
 
-#### 1.1.8 Semantic Search ####
+#### 1.1.8 Semantic Tagging ####
 * 1.1.8.1 The results of the advanced search shall include recipes, ingredients and restaurants that are semantically related to the search query via semantic tagging.
 
 #### 1.1.9 Recommendations ####
