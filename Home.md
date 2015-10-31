@@ -36,7 +36,7 @@ By this project we will create a system that links the food providers and consum
 ## Mockups ##
 * [Web Mockups](WebMockups)
 * [Mobile Mockups](MobileMockups)
-** [Recipe Creation Mockup](RecipeCreationMockup)
+  * [Recipe Creation Mockup](RecipeCreationMockup)
 
 ## Diagrams ##
 * [Class Diagrams](ClassDiagrams)
