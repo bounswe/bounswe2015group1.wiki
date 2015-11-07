@@ -3,18 +3,16 @@
 
 # Info #
 
-Junior computer engineer @BOUN
+Senior computer engineer @BOUN
 
-Love people
+Love people,
 
-Love life
+Love life,
 
 
 
 Cheers!
 
 # Contact #
-
-_cagla.balcik@boun.edu.tr_
 
 _caglabalcik3@gmail.com_
