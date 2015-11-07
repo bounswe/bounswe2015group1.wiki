@@ -1,7 +1,7 @@
 ![https://avatars1.githubusercontent.com/u/12126143?v=3&s=460]
 (https://avatars1.githubusercontent.com/u/12126143?v=3&s=460)
 
-# Info #
+# Me #
 
 Senior computer engineer @BOUN
 
