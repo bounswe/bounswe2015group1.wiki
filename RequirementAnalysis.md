@@ -38,7 +38,7 @@ This project is a web and android client awareness tool that aims to help its us
 * 1.1.4.1 By default, search shall consider user preferences and gives result according to them unless otherwise specifically pointed out:
   * 1.1.4.1.1 Results that contradict given health conditions and food intolerances will not be shown.
   * 1.1.4.1.2 Results that contradict given food preferences and given diet will be shown in lower positions.
-  * 1.1.4.1.3 Results that have higher rate and users favorites according to previous actions will be shown in higher positions.
+  * 1.1.4.1.3 Results that have higher rate and users favourites according to previous actions will be shown in higher positions.
   * 1.1.4.1.4 Results that esteemed to be harmful will be shown with warnings on it.
 
 #### 1.1.5 Advanced Search ####
@@ -95,14 +95,11 @@ This project is a web and android client awareness tool that aims to help its us
 ### 2.3 Efficiency ###
 * 2.3.1 Average response time of both system and mobile application should be lower than 1 second (not including network latency).
 
-### 2.4 Flexibility ###
-* 2.4.1 Web site and mobile application should be configurable to be able to react fast to customer's requests.
+### 2.4 Ease of use ###
+* 2.4.1 Web site and mobile application should be natural in navigation and usage, so that even a first user could do any requested task.
 
-### 2.5 Ease of use ###
-* 2.5.1 Web site and mobile application should be natural in navigation and usage, so that even a first user could do any requested task.
-
-### 2.6 Maintainability ###
-* 2.6.1 The system should give customers immediate access to the maintenance updates—both small changes and critical upgrades should be able to be installed immediately.
+### 2.5 Maintainability ###
+* 2.5.1 The system should give customers immediate access to the maintenance updates—both small changes and critical upgrades should be able to be installed immediately.
 
 <a href='Hidden comment: 
 Dictionary part completely taken from "2014group1" so it is important to control and internalize this part...
