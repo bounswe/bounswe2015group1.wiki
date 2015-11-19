@@ -6,7 +6,7 @@ About:
   * Advanced Search page is designed.
 
 Attendance: 
-  * (Mert Tiftikçi)[MertTiftikci]
-  * (Akın Toksan)[AkinToksan]
-  * (Görkem Önder)[GorkemOnder]
+  * [Mert Tiftikçi](MertTiftikci)
+  * [Akın Toksan](AkinToksan)
+  * [Görkem Önder](GorkemOnder)
   
