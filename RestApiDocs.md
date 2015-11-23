@@ -53,3 +53,45 @@ This API call doesn't take any input but the authorization header. It will inval
 To authenticate for the API, you need to get an access token with the login API call. The accessToken field of the object is the token you'll use for authentication.
 
 You need to set the HTTP `Authorization` header to `Bearer <your access token>` for authentication.
+
+## Recipes
+An example recipe object is as follows:
+
+`[{"id":2,"userId":6,"name":"bofstroganof","ingredients":[{"ingredientId":"xdxdxd","name":"et","amount":200,"unit":"gram"}],"description":"aaa"}]`
+
+description field is optional
+
+ingredientId field is what's returned by the ingredient search api call (not autocomplete)
+
+### Add a Recipe
+`POST /api/recipe`
+
+You need to be logged in, id and userId fields are auto-assigned, description is optional
+The response is the created recipe object
+
+### View a Recipe
+`GET /api/recipe/view/{id}`
+
+Returns the recipe with the given id.
+
+### Get all Recipes
+`GET /api/recipe/all`
+
+Returns the list of all recipes in the system
+
+### Get all Recipes by a user
+`GET /api/recipe/user/{userId}`
+
+Returns the list of all recipes by the given user.
+
+## Ingredients
+
+The ingredient subsystem mirrors nutritionix APIs, so documentation on these specific API calls can be found at https://developer.nutritionix.com/docs/v1_1 and https://developer.nutritionix.com/docs/v2
+
+The calls are
+
+`GET /api/ingredient/autocomplete/{query}`
+
+`GET /api/ingredient/search/{query}`
+
+`GET /api/ingredient/item/{itemId}`
