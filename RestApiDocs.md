@@ -1,20 +1,23 @@
-## Users
+## User
 
 A User object has the following fields:
 
 * id : Integer
 * email : String
+* isRestaurant : Boolean
 * password : String (only used for setting a value, never returned)
 * fullName : String (Optional)
 * location : String (Optional)
 * dateOfBirth : Date (Either as a millisecond unix timestamp, or in "YYYY-MM-DD" format) (Optional)
 
 ### List All Users
+
 `GET /api/user`
 
 returns a list of user objects as defined above.
 
 ### Add a user
+
 `POST /api/user`
 
 The post body should contain a user object in JSON format as described above (including password, but not including id, which will be auto-generated). The response is the saved user object, that includes the auto-generated id.
@@ -54,37 +57,31 @@ To authenticate for the API, you need to get an access token with the login API 
 
 You need to set the HTTP `Authorization` header to `Bearer <your access token>` for authentication.
 
-## Recipes
-An example recipe object is as follows:
+### Nutrition
 
-`[{"id":2,"userId":6,"name":"bofstroganof","ingredients":[{"ingredientId":"xdxdxd","name":"et","amount":200,"unit":"gram"}],"description":"aaa"}]`
+A Ingredient object has the following fields:
 
-description field is optional
+* id : Integer
+* calories : Float
+* carbohydrate : Float
+* fats : Float
+* proteins : Float
+* sodium : Float
+* fiber : Float
+* cholesterol : Float
+* sugars : Float
+* iron : Float
+
+## Ingredient
+
+A Ingredient object has the following fields:
+
+* ingredientId : String
+* name : String
+* amount : Integer
+* nutritions : Nutrition
 
 ingredientId field is what's returned by the ingredient search api call (not autocomplete)
-
-### Add a Recipe
-`POST /api/recipe`
-
-You need to be logged in, id and userId fields are auto-assigned, description is optional
-The response is the created recipe object
-
-### View a Recipe
-`GET /api/recipe/view/{id}`
-
-Returns the recipe with the given id.
-
-### Get all Recipes
-`GET /api/recipe/all`
-
-Returns the list of all recipes in the system
-
-### Get all Recipes by a user
-`GET /api/recipe/user/{userId}`
-
-Returns the list of all recipes by the given user.
-
-## Ingredients
 
 The ingredient subsystem mirrors nutritionix APIs, so documentation on these specific API calls can be found at https://developer.nutritionix.com/docs/v1_1 and https://developer.nutritionix.com/docs/v2
 
@@ -95,3 +92,116 @@ The calls are
 `GET /api/ingredient/search/{query}`
 
 `GET /api/ingredient/item/{itemId}`
+
+## Recipe
+
+A Recipe object has the following fields:
+
+* id : Integer
+* userId : Integer
+* name : String
+* description : String
+* createdAt : Date
+* tags : String[]
+* ingredients : Ingredient[]
+* nutritions : Nutrition
+
+description field is optional
+
+### Add a Recipe
+
+`POST /api/recipe`
+
+You need to be logged in, id and userId fields are auto-assigned, description is optional
+The response is the created recipe object
+
+### View a Recipe
+
+`GET /api/recipe/view/{id}`
+
+Returns the recipe with the given id.
+
+### Get all Recipes
+
+`GET /api/recipe/all`
+
+Returns the list of all recipes in the system
+
+### Get all Recipes by a user
+
+`GET /api/recipe/user/{userId}`
+
+Returns the list of all recipes by the given user.
+
+### Get all Tags by a user
+
+`GET /api/recipe/tags/{id}`
+
+Returns the array of all tags by the given user.
+
+## Menu
+
+A Menu object has the following fields:
+
+* id : Integer
+* name : String
+* userId : Integer
+* period : String
+* createdAt : Integer
+
+### Get all Menus
+
+`GET /api/menu`
+
+Exclude field id on body.
+
+### Make a Menu
+
+`POST /api/menu/{userId}`
+
+Exclude field id on body.
+
+### View a Menu
+
+`GET /api/menu/{id}`
+
+### View Recipes of Menu
+
+`GET /api/menu/{id}/recipes`
+
+## Comment
+
+A Comment object has the following fields:
+
+* id : Integer
+* userId : Integer
+* type : String
+* parentId : Integer
+* body : String
+* createdAt : Date
+
+### Make a Comment
+
+`POST /api/comment/{userId}`
+
+Exclude field id on body.
+
+### Delete a Comment
+
+`POST /api/comment/{userId}/delete`
+
+## Search
+
+User can make basic search in recipes and menus.
+
+### Search in recipes
+
+`GET /api/search/recipe/{q}`
+
+Query will search in names and tags of recipes and returns array of recipes.
+
+### Search in Menus
+
+`GET /api/search/menu/{q}`
+
+Query will search in names and returns array of menus.
