@@ -188,7 +188,7 @@ parentId is the id of the item that the user has commented on. If the type is "r
 
 `GET /api/comment/{type}/{parentId}`
 
-### List Comments Of A User
+### List Comments By A User
 
 `GET /api/comment/{type}/{parentId}/{userId}`
 
@@ -233,7 +233,7 @@ You need to be logged in, userId field is auto-assigned from the authorization t
 
 `GET /api/rate/{type}/{parentId}`
 
-### Get the rating of a specific user
+### Get the rating by a specific user
 
 `GET /api/rate/{type}/{parentId}/{userId}`
 
