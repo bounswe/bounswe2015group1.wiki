@@ -59,7 +59,7 @@ You need to set the HTTP `Authorization` header to `Bearer <your access token>` 
 
 ### Nutrition
 
-A Ingredient object has the following fields:
+A Nutrition object has the following fields:
 
 * id : Integer
 * calories : Float
@@ -146,7 +146,9 @@ A Menu object has the following fields:
 * id : Integer
 * name : String
 * userId : Integer
-* period : String
+* period : String (Can be "daily" | "weekly" | "monthly")
+* recipeIds : Integer[]
+* description : String
 * createdAt : Integer
 
 ### Get all Menus
@@ -175,10 +177,12 @@ A Comment object has the following fields:
 
 * id : Integer
 * userId : Integer
-* type : String
+* type : String (Can be "user" | "recipe" | "menu")
 * parentId : Integer
 * body : String
 * createdAt : Date
+
+parentId is the id of the item that the user has commented on. If the type is "recipe", parentId indicates recipe id.
 
 ### Make a Comment
 
@@ -189,6 +193,25 @@ Exclude field id on body.
 ### Delete a Comment
 
 `POST /api/comment/{userId}/delete`
+
+## Rating
+
+A Rating object has the following fields:
+
+* id : Integer
+* userId : Integer
+* type : String (Can be "user" | "recipe" | "menu")
+* parentId : Integer
+* rating : Integer (between 1 and 5)
+* createdAt : Date
+
+parentId is the id of the item that the user has rated. If the type is "recipe", parentId indicates recipe id.
+
+### Rate an item
+
+`POST /api/rate/{userId}`
+
+Exclude field id on body.
 
 ## Search
 
