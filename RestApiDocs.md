@@ -184,6 +184,14 @@ A Comment object has the following fields:
 
 parentId is the id of the item that the user has commented on. If the type is "recipe", parentId indicates recipe id.
 
+### List All Comments
+
+`GET /api/comment/{type}/{parentId}`
+
+### List Comments Of A User
+
+`GET /api/comment/{type}/{parentId}/{userId}`
+
 ### Make a Comment
 
 `POST /api/comment/`
@@ -220,6 +228,14 @@ Exclude field id on body. You need to be logged in, userId field is auto-assigne
 `POST /api/rate/update`
 
 You need to be logged in, userId field is auto-assigned from the authorization token.
+
+### Get Average Rating of An Item
+
+`GET /api/rate/{type}/{parentId}`
+
+### Get the rating of a specific user
+
+`GET /api/rate/{type}/{parentId}/{userId}`
 
 ## Search
 
