@@ -177,6 +177,7 @@ A Comment object has the following fields:
 
 * id : Integer
 * userId : Integer
+* userFullName : String
 * type : String (Can be "user" | "recipe" | "menu")
 * parentId : Integer
 * body : String
@@ -196,7 +197,7 @@ parentId is the id of the item that the user has commented on. If the type is "r
 
 `POST /api/comment/`
 
-Exclude field id on body. You need to be logged in, userId field is auto-assigned from the authorization token.
+Exclude field id and userFullName on body. You need to be logged in, userId field is auto-assigned from the authorization token.
 
 ### Delete a Comment
 
