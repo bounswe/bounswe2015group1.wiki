@@ -159,9 +159,9 @@ Exclude field id on body.
 
 ### Make a Menu
 
-`POST /api/menu/{userId}`
+`POST /api/menu`
 
-Exclude field id on body.
+Exclude field id on body. You need to be logged in, userId field is auto-assigned from the authorization token.
 
 ### View a Menu
 
@@ -186,13 +186,15 @@ parentId is the id of the item that the user has commented on. If the type is "r
 
 ### Make a Comment
 
-`POST /api/comment/{userId}`
+`POST /api/comment/`
 
-Exclude field id on body.
+Exclude field id on body. You need to be logged in, userId field is auto-assigned from the authorization token.
 
 ### Delete a Comment
 
-`POST /api/comment/{userId}/delete`
+`POST /api/comment/delete`
+
+You need to be logged in, userId field is auto-assigned from the authorization token.
 
 ## Rating
 
@@ -209,9 +211,15 @@ parentId is the id of the item that the user has rated. If the type is "recipe",
 
 ### Rate an item
 
-`POST /api/rate/{userId}`
+`POST /api/rate`
 
-Exclude field id on body.
+Exclude field id on body. You need to be logged in, userId field is auto-assigned from the authorization token.
+
+### Update a rating
+
+`POST /api/rate/update`
+
+You need to be logged in, userId field is auto-assigned from the authorization token.
 
 ## Search
 
