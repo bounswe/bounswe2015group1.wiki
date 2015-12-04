@@ -212,7 +212,7 @@ A Rating object has the following fields:
 * userId : Integer
 * type : String (Can be "user" | "recipe" | "menu")
 * parentId : Integer
-* rating : Integer (between 1 and 5)
+* rating : Float (between 0 and 5)
 * createdAt : Date
 
 parentId is the id of the item that the user has rated. If the type is "recipe", parentId indicates recipe id.
