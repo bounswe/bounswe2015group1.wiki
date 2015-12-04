@@ -148,6 +148,7 @@ A Menu object has the following fields:
 * userId : Integer
 * period : String (Can be "daily" | "weekly" | "monthly")
 * recipeIds : Integer[]
+* recipeNames : String[] (Only available in response from server, Maps with recipeIds)
 * description : String
 * createdAt : Integer
 
