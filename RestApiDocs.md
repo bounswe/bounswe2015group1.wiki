@@ -225,12 +225,6 @@ parentId is the id of the item that the user has rated. If the type is "recipe",
 
 Exclude field id on body. You need to be logged in, userId field is auto-assigned from the authorization token.
 
-### Update a rating
-
-`POST /api/rate/update`
-
-You need to be logged in, userId field is auto-assigned from the authorization token.
-
 ### Get Average Rating of An Item
 
 `GET /api/rate/{type}/{parentId}`
