@@ -162,7 +162,9 @@ Exclude field id on body.
 
 `POST /api/menu`
 
-Exclude field id on body. You need to be logged in, userId field is auto-assigned from the authorization token.
+Exclude field id on body.
+Exclude field userId(You need to be logged in, userId field is auto-assigned from the authorization token).
+Exclude field recipeNames.
 
 ### View a Menu
 
