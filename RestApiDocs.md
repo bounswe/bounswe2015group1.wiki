@@ -139,6 +139,12 @@ Returns the list of all recipes by the given user.
 
 Returns the array of all tags by the given user.
 
+### Get recommended recipes
+
+`GET /api/recipe/recommend/{id}/
+
+Returns an array of recipes similar to the one with given id.
+
 ## Menu
 
 A Menu object has the following fields:
