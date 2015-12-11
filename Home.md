@@ -24,6 +24,9 @@ By this project we will create a system that links the food providers and consum
 * [Crowdsourcing](Crowdsourcing)
 * [Semantic Tagging](SemanticTagging)
 
+## Code Review ##
+ * [Code Review Assignment](CodeReviewAssignment)
+
 ## Documents ##
 * [Requirement Analysis](RequirementAnalysis)
 * [Domain Analysis](DomainAnalysis)
