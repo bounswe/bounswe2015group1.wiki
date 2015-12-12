@@ -2,4 +2,4 @@ Code Review URLs:
 
  *  [Görkem Önder]() reviewed [Mustafa Efendioğlu]()'s commit : [Review](https://github.com/bounswe/bounswe2015group1/issues/125)
  *  [Alper Yayıkçı](https://github.com/bounswe/bounswe2015group1/wiki/MehmetAlperYayikci) reviewed [Alp Hekimoğlu](https://github.com/bounswe/bounswe2015group1/wiki/AlpHekimoglu)'s commit : [Review](https://github.com/bounswe/bounswe2015group1/issues/126)
- *  [Onur Güler]() reviewed [Akın Toksan]()'s commit: [Review](https://github.com/bounswe/bounswe2015group1/issues/122)
+ *  [Onur Güler](OnurGuler) reviewed [Akın Toksan](AkinToksan)'s commit: [Review](https://github.com/bounswe/bounswe2015group1/issues/122)
