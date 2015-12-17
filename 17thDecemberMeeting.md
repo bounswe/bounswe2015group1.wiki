@@ -1,8 +1,8 @@
 Place: Eta 46
 
-Discussion:
+# Discussion: #
 
-# WEB #
+## WEB ##
 Recipe creation to be done. 
 When a menu is searched, If searched menu does not exists, menu tab shall be visible.
 
