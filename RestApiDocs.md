@@ -256,3 +256,30 @@ Query will search in names and tags of recipes and returns array of recipes.
 `GET /api/search/menu/{q}`
 
 Query will search in names and returns array of menus.
+
+## User Consumption
+
+The user_consumption table has the following fields.
+
+* id : Integer
+* userId : Integer
+* recipeId : Integer
+* createdAt : Date
+
+User can inform the system that he/she has eaten the food given a recipe. 
+
+### Consume
+
+`POST /api/consume`
+
+Exclude field id on body. You need to be logged in, userId field is auto-assigned from the authorization token.
+
+### Get Daily Average Nutrition Consumption of a User
+
+`GET /api/consume/daily/average/{userId}`
+
+Query will return a nutrition object with the daily average values.
+
+### Get All Recipes Consumed by a User
+
+`GET /api/consume/{userId}`
