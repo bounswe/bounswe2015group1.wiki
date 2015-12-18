@@ -266,7 +266,7 @@ The user_consumption table has the following fields.
 * recipeId : Integer
 * createdAt : Date
 
-User can inform the system that he/she has eaten the food given a recipe. 
+User can inform the system that he/she has eaten the food given in a recipe. 
 
 ### Consume
 
