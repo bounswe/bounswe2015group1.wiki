@@ -1,3 +1,5 @@
+## For the sake of simplicity you can use this [JSON Formatter](http://www.jsoneditoronline.org/)
+
 ### POST api/recipe
 {
   "name": "chrismast pizza",
