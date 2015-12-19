@@ -1,4 +1,4 @@
-## For the sake of simplicity you can use this [JSON Formatter](http://www.jsoneditoronline.org/)
+ _For the sake of simplicity you can use this [JSON Formatter](http://www.jsoneditoronline.org/)_
 
 ### POST api/recipe
 {
