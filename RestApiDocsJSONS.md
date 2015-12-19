@@ -1,4 +1,4 @@
-### POST api/recipe ### 
+### POST api/recipe
 {
   "name": "chrismast pizza",
   "ingredients": [
