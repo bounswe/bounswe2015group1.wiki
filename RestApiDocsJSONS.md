@@ -27,3 +27,7 @@
         "iron":2.0  
   }
 }
+
+
+### POST api/user
+{"email":"onurmusa2","password":"mama","fullName":"onurgörkem","location":"bingol","dateOfBirth":"2001-09-28","isRestaurant":false}
