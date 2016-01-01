@@ -297,7 +297,7 @@ Query will return a nutrition object with the daily average values.
 
 `GET /api/consume/{userId}`
 
-Query will return a list recipes consumed by the given user.
+Query will return a list recipes consumed by the given user. (Even if the user has consumed a recipe more than once, that recipe will be shown in the returned list only once.)
 
 
 ##USER ALLERGY
