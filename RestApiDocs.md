@@ -146,11 +146,18 @@ Returns the list of all recipes by the given user.
 
 Returns the array of all tags by the given user.
 
-### Get recommended recipes
+### Get recommended recipes for a recipe
 
 `GET /api/recipe/recommend/{id}/
 
 Returns an array of recipes similar to the one with given id.
+
+
+### Get recommended recipes for user
+
+`GET /api/recipe/recommend/
+
+Returns all recommended recipes for user
 
 ### Update a recipe
 `POST /api/recipe/update`
