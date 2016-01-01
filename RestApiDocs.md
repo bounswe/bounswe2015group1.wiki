@@ -287,9 +287,12 @@ Query will return a nutrition object with the daily average values.
 
 ##USER ALLERGY
 
+The user_allergy table has the following fields.
+
 * userId : Integer
 * ingredientId : String
 
+User can inform the system about what ingredients he/she has allergy to.
 ### Add User Allergy
 
 `POST /api/allergy`
@@ -300,4 +303,4 @@ You need to be logged in. Give just ingredientId field, userId field is auto-ass
 
 `GET /api/allergy/user/{userId}`
 
-Query will return an allergy object.
+Query will return list of allergy objects.
