@@ -9,6 +9,7 @@ A User object has the following fields:
 * fullName : String (Optional)
 * location : String (Optional)
 * dateOfBirth : Date (Either as a millisecond unix timestamp, or in "YYYY-MM-DD" format) (Optional)
+* rating : Float(optional)
 
 ### List All Users
 
@@ -105,6 +106,7 @@ A Recipe object has the following fields:
 * tags : String[]
 * ingredients : Ingredient[]
 * nutritions : Nutrition
+* rating : Float
 
 description field is optional
 
@@ -112,7 +114,7 @@ description field is optional
 
 `POST /api/recipe`
 
-You need to be logged in, id and userId fields are auto-assigned, description is optional
+You need to be logged in, id and userId fields are auto-assigned, description is optional, rating is not required.
 The response is the created recipe object
 
 ### View a Recipe
@@ -157,6 +159,7 @@ A Menu object has the following fields:
 * recipeNames : String[] (Only available in response from server, Maps with recipeIds)
 * description : String
 * createdAt : Integer
+* rating  : Float(optional)
 
 ### Get all Menus
 
