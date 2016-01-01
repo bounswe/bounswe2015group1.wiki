@@ -1,6 +1,6 @@
 # SCENARIO #1 #
 
-  * **Actors:**Çağla (a registered user)
+  * **Actors:** Çağla (a registered user)
   * **Goal Task:**Çağla wants to log into the system.
   * **Actions:**
     1. Çağla types her username that she took when she signed up to the system.
@@ -9,7 +9,7 @@
 
 # SCENARIO #2 #
 
-  * **Actors:**Onur (a registered user)
+  * **Actors:** Onur (a registered user)
   * **Goal Task:**Onur wants to make its profile invisible to other people.
   * **Actions:**
     1. Onur logs into system with his credentials.
@@ -19,7 +19,7 @@
 
 # SCENARIO #3 #
 
-  * **Actors:**Mert (a registered user)
+  * **Actors:** Mert (a registered user)
   * **Goal Task:**Mert wants to find some sweet even he has the gluten intolerance.
   * **Actions:**
     1. Mert logs into the system with his credentials.
@@ -30,7 +30,7 @@
 
 # SCENARIO #4 #
 
-  * **Actors:**Alp (a guest user)
+  * **Actors:** Alp (a guest user)
   * **Goal Task:**Alp wants to find a new recipe which contains B12 vitamin.
   * **Actions:**
     1. Alp types B12 in the search text bar.
@@ -41,7 +41,7 @@
 
 # SCENARIO #5 #
 
-  * **Actors:**Alpcan (a registered user)
+  * **Actors:** Alpcan (a registered user)
   * **Goal Task:**Alpcan wants to find a new recipe which is good for himself and he wants to use his profile info as search options.
   * **Actions:**
     1. Alpcan clicks advanced search button on home page of system.
