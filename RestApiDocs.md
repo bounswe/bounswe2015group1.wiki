@@ -152,6 +152,11 @@ Returns the array of all tags by the given user.
 
 Returns an array of recipes similar to the one with given id.
 
+### Update a recipe
+`POST /api/recipe/update`
+
+The post body should contain a Recipe object in JSON format as described above (including password and id). The response is the updated Recipe object.
+
 ## Menu
 
 A Menu object has the following fields:
