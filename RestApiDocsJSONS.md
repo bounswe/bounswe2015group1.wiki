@@ -36,3 +36,12 @@
 
 ### POST api/allergy
 {   "ingredientId" : "asdasdasdasdas" }
+
+
+### POST api/menu
+{
+"name" : "Gorkem's Special Vol 2",
+"period" : "weekly",
+"recipeIds" : [7,8],
+"description" : "Gorkem rocks"
+}
