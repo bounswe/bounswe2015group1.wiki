@@ -290,13 +290,13 @@ Query will return a nutrition object with the daily average values.
 * userId : Integer
 * ingredientId : String
 
-## Add User Allergy
+### Add User Allergy
 
 `POST /api/allergy`
 
 You need to be logged in. Give just ingredientId field, userId field is auto-assigned from the authorization token.
 
-## Get User Allergy
+### Get User Allergy
 
 `GET /api/allergy/user/{userId}`
 
