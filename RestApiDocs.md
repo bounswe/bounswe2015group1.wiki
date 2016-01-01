@@ -272,7 +272,7 @@ User can inform the system that he/she has eaten the food given in a recipe.
 
 `POST /api/consume`
 
-Exclude field id on body. You need to be logged in, userId field is auto-assigned from the authorization token.
+User needs to be logged in. Put the whole recipe object in the postbody and post it.
 
 ### Get Daily Average Nutrition Consumption of a User
 
@@ -283,6 +283,8 @@ Query will return a nutrition object with the daily average values.
 ### Get All Recipes Consumed by a User
 
 `GET /api/consume/{userId}`
+
+Query will return a list recipes consumed by the given user.
 
 
 ##USER ALLERGY
