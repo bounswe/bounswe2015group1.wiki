@@ -272,7 +272,7 @@ User can inform the system that he/she has eaten the food given in a recipe.
 
 `POST /api/consume`
 
-User needs to be logged in. Put the whole recipe object in the postbody and post it.
+User needs to be logged in. Put the whole recipe object in the postbody and post it. INCLUDE the field id in the body.
 
 ### Get Daily Average Nutrition Consumption of a User
 
