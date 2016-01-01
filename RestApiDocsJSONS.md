@@ -40,7 +40,7 @@
 
 ### POST api/menu
 {
-"name" : "Gorkem's Special Vol 2",
+"name" : "Gorkem's Special",
 "period" : "weekly",
 "recipeIds" : [7,8],
 "description" : "Gorkem rocks"
