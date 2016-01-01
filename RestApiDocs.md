@@ -283,3 +283,21 @@ Query will return a nutrition object with the daily average values.
 ### Get All Recipes Consumed by a User
 
 `GET /api/consume/{userId}`
+
+
+##USER ALLERGY
+
+* userId : Integer
+* ingredientId : String
+
+## Add User Allergy
+
+`POST /api/allergy`
+
+You need to be logged in. Give just ingredientId field, userId field is auto-assigned from the authorization token.
+
+## Get User Allergy
+
+`GET /api/allergy/user/{userId}`
+
+Query will return an allergy object.
