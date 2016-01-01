@@ -45,3 +45,20 @@
 "recipeIds" : [7,8],
 "description" : "Gorkem rocks"
 }
+
+### POST /api/recipe/update
+
+id and userId fields must be send in update operation
+
+{"id":20,
+"userId":3,
+"name":"chrismastm pizza",
+"ingredients":[
+    {"ingredientId":"4asdas","name":"mercimek","amount":3},
+    {"ingredientId":"9ada","name":"tursucuk","amount":4}],
+"description":"senin pizza",
+"tags":["merci","ye","pizza","bul","yeniyil"],
+"createdAt":1450551250652,
+"nutritions":{"id":10,"calories":6.2,"carbohydrate":2.2,
+            "fats":8.0,"proteins":5.1,"sodium":9.5,"fiber":1.1,"cholesterol":3.2,"sugars":0.0,"iron":2.0},
+"rating":0.0}
