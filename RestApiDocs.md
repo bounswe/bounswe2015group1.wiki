@@ -29,6 +29,11 @@ The post body should contain a user object in JSON format as described above (in
 
 This will return a user object in JSON format or a 404 Not Found response if no user with that id exists.
 
+### Update a user
+`POST /api/user/update`
+
+The post body should contain a user object in JSON format as described above (including password and id). The response is the updated user object.
+
 ## Session Management (Login/Logout)
 
 An Access Token object is used for authenticating a user with the API. Its fields are:
