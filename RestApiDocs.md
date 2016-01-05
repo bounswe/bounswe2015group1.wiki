@@ -200,6 +200,10 @@ Exclude field recipeNames.
 
 `GET /api/menu/{id}/recipes`
 
+### View Menus of User
+
+`GET /api/menu/user/{id}`
+
 ## Comment
 
 A Comment object has the following fields:
