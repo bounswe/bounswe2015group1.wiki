@@ -82,6 +82,7 @@ By this project we will create a system that links the food providers and consum
 * [17th November Meeting](17thNovemberMeeting)
 * [24th November Meeting](24thNovemberMeeting)
 * [17th December Meeting](17thDecemberMeeting)
+* [5th January Meeting](5thJanuaryMeeting)
 
 
 **Communicator of the team:** [Çağla Balçık](CaglaBalcik)
