@@ -338,10 +338,11 @@ User can make advanced search. clients should be able to filter allergens in cli
 
 ### Get Advanced Search Results
 
-`GET /api/search/advancedSearch/{query}?parameters`
+`GET /api/search/advancedSearch/recipe/{query}?parameters`
+
+`GET /api/search/advancedSearch/menu/{query}?parameters`
 
 #### parameters
-* recipeOrMenu : 1 for recipe, 2 for menu, 3 for both
 * minRating: Float
 * maxRating: Float
 * period: String
