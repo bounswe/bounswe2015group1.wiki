@@ -5,6 +5,8 @@ We talked about advanced search. We decide that following filters will be used i
 * User filters according to period of menu
 * User filters according to allergens
 * User filters according to nutritional values
+* User filters ingredients which is not wanted
+* User filters ingredients which is wanted
 
 ## Attendance ##
 
