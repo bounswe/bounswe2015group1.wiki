@@ -330,3 +330,38 @@ You need to be logged in. Give just ingredientId field, userId field is auto-ass
 `GET /api/allergy/user/{userId}`
 
 Query will return list of allergy objects.
+
+
+##ADVANCED SEARCH
+
+User can make advanced search. clients should be able to filter allergens in clients side.
+
+### Get Advanced Search Results
+
+`GET /api/search/advancedSearch/{query}?parameters`
+
+#### parameters
+* recipeOrMenu : 1 for recipe, 2 for menu, 3 for both
+* minRating: Float
+* maxRating: Float
+* period: String
+* wantedIngredients: String ; ingredients should be comma separated
+* notWantedIngredients: String ; ingredients should be comma separated
+* minCalories: Float
+* maxCalories: Float
+* minCarbohydrate : Float
+* maxCarbohydrate : Float
+* minFats : Float
+* maxFats : Float
+* minProteins : Float
+* maxProteins : Float
+* minSodium : Float
+* maxSodium : Float
+* minFiber : Float
+* maxFiber : Float
+* minCholesterol : Float
+* maxCholesterol : Float
+* minSugars : Float
+* maxSugars : Float
+* minIron : Float
+* maxIron : Float
