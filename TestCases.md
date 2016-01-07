@@ -12,8 +12,7 @@
 
 **Test Designed date:** 21.05.2015
 
-**Test Executed by:** Mert Tiftikçi, Görkem Önder, Mert Oğuz, Atakan Arıkan, Mustafa Efendioğlu
-
+**Test Executed by:** Muratcan Karacabey, Erdem Toraman, Mert Oğuz, Atakan Arıkan, Buğra Çil
 **Test Execution date:**  7/1/2016
 
 **Requirements Tested:** 1.1.6.3
