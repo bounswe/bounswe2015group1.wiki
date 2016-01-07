@@ -1,5 +1,3 @@
-* Rib Eye Steaks: http://allrecipes.com/recipe/14624/rib-eye-steaks-with-a-soy-and-ginger-marinade/?internalSource=staff%20pick&referringId=475&referringContentType=recipe%20hub
-
 * Roast Vegetable Salad (Vegan): http://www.jamieoliver.com/recipes/vegetables-recipes/roast-vegetable-salad/
 
 * Sesame seared salmon: http://www.jamieoliver.com/recipes/fish-recipes/sesame-seared-salmon/#cD7XMrQqXLqmCO2A.97
