@@ -16,8 +16,6 @@
 
 * Persian squash & pistachio roast: http://www.jamieoliver.com/recipes/vegetables-recipes/persian-squash-pistachio-roast/#ekgUPsK04b2eeBhC.97
 
-* Asian seared tuna: http://www.jamieoliver.com/recipes/fish-recipes/asian-seared-tuna/#eCvxhPRZJVUW8mYt.97
-
 * Fresh Asian noodle salad: http://www.jamieoliver.com/recipes/beef-recipes/fresh-asian-noodle-salad/#typJEzxXLjwJkU6j.97
 
 * Italian style antipasti plate: http://www.jamieoliver.com/recipes/duck-recipes/italian-style-antipasti-plate/#SiFmBJpFp3Lt3uDM.97
