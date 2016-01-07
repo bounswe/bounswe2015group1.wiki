@@ -1,4 +1,4 @@
-* Sesame seared salmon: http://www.jamieoliver.com/recipes/fish-recipes/sesame-seared-salmon/#cD7XMrQqXLqmCO2A.97
+* Kisir (Bulgur Wheat Salad): http://www.food.com/recipe/kisir-turkish-bulgur-wheat-salad-179433
 
 * Granola with fruits: http://www.jamieoliver.com/recipes/fruit-recipes/super-toasted-granola-with-chewy-fruit/#97rhZU4pqf0PWqJ7.97
 
@@ -49,8 +49,6 @@
 * Turkish Meat Rolls (Kiymali Borek): http://www.food.com/recipe/borek-turkish-meat-rolls-228903
 
 * Spinach and Cheese Turkish Pides: http://www.food.com/recipe/spinach-and-cheese-turkish-pides-141104
-
-* Kisir (Bulgur Wheat Salad): http://www.food.com/recipe/kisir-turkish-bulgur-wheat-salad-179433
 
 * Watermelon and Goat Cheese Salad: http://www.food.com/recipe/watermelon-and-goat-cheese-salad-318632
 
