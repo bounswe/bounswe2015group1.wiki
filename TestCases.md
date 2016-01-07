@@ -24,7 +24,7 @@
 
 | Step | Test Steps | Test Data | Expected Result | Actual Result | Status | Notes |
 |:-----|:-----------|:----------|:----------------|:--------------|:-------|:------|
-| 1 | Go to main page  | MainPageURL | See homepage for the user and a menu at the top | -- | -- | -- |
+| 1 | Go to main page  | MainPageURL | See homepage for the user and a menu at the top | See homepage for the user and a menu at the top | -- | -- |
 | 2 | Click on Recipe  | RecipePageURL = Karnıyarık Recipe URL  | See the recipe of karnıyarık | -- | -- | -- |
 | 3 |Click on Add Comment  | Comment = Rezil bir tarif | Comment is added | -- | -- | -- |
 
