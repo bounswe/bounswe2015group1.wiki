@@ -4,8 +4,6 @@
 
 * Stuffed cabbage rolls: http://www.jamieoliver.com/recipes/vegetables-recipes/stuffed-cabbage-rolls/#mAwJ2xWUpomXVYr9.97
 
-* Everything cookies: http://www.jamieoliver.com/recipes/uncategorised-recipes/everything-cookies/#PwjHdoV204AJkFXA.97
-
 * Chicken soup with spring veg & pasta: http://www.jamieoliver.com/recipes/chicken-recipes/chicken-soup-with-spring-veg-pasta/#3IlKsletZkltHmlW.99
 
 * Salsa spaghetti: http://www.jamieoliver.com/recipes/pasta-recipes/salsa-spaghetti/#fqT7PvArJ8mgKbYV.97
