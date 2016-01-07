@@ -2,8 +2,6 @@
 
 * Stuffed cabbage rolls: http://www.jamieoliver.com/recipes/vegetables-recipes/stuffed-cabbage-rolls/#mAwJ2xWUpomXVYr9.97
 
-* Chicken soup with spring veg & pasta: http://www.jamieoliver.com/recipes/chicken-recipes/chicken-soup-with-spring-veg-pasta/#3IlKsletZkltHmlW.99
-
 * Salsa spaghetti: http://www.jamieoliver.com/recipes/pasta-recipes/salsa-spaghetti/#fqT7PvArJ8mgKbYV.97
 
 * Egg Salad: http://www.jamieoliver.com/recipes/egg-recipes/broccoli-boiled-egg-salad-with-anchovies-chillis-croutons/#mgoxGe27BqxsFVlE.97
@@ -26,13 +24,9 @@
 
 * Chinese Pepper Steak: http://allrecipes.com/recipe/172704/chinese-pepper-steak/?internalSource=previously%20viewed&referringContentType=home%20page
 
-* General Tsao's Chicken: http://allrecipes.com/recipe/91499/general-tsaos-chicken-ii/?internalSource=previously%20viewed&referringContentType=home%20page
-
 * World's Best Lasagna: http://allrecipes.com/recipe/23600/worlds-best-lasagna/?internalSource=previously%20viewed&referringContentType=home%20page
 
 * Quick and Easy Chicken Noodle Soup: http://allrecipes.com/recipe/26460/quick-and-easy-chicken-noodle-soup/?internalSource=recipe%20hub&referringId=1246&referringContentType=global%20nav
-
-* Hungarian Mushroom Soup: http://allrecipes.com/recipe/17897/hungarian-mushroom-soup/
 
 * Sweet Pumpkin: http://www.turkishfoodandrecipes.com/
 
