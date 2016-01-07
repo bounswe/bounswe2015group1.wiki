@@ -366,3 +366,15 @@ User can make advanced search. clients should be able to filter allergens in cli
 * maxSugars : Float
 * minIron : Float
 * maxIron : Float
+
+##SEMANTIC SEARCH
+
+User can perform semantic search. There shouldn't be any new screen for this but instead this API should be used additionally whenever a basic search is performed.
+
+### Get Semantic Search Results For Recipes
+
+`GET /api/search/semanticSearch/recipe/{query}`
+
+### Get Semantic Search Results For Menus
+
+`GET /api/search/semanticSearch/menu/{query}`
