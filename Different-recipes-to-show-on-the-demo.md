@@ -1,4 +1,4 @@
-* Rib Eye Steaks with a Soy and Ginger Marinade: http://allrecipes.com/recipe/14624/rib-eye-steaks-with-a-soy-and-ginger-marinade/?internalSource=staff%20pick&referringId=475&referringContentType=recipe%20hub
+* Rib Eye Steaks: http://allrecipes.com/recipe/14624/rib-eye-steaks-with-a-soy-and-ginger-marinade/?internalSource=staff%20pick&referringId=475&referringContentType=recipe%20hub
 
 * Roast Vegetable Salad (Vegan): http://www.jamieoliver.com/recipes/vegetables-recipes/roast-vegetable-salad/
 
@@ -29,8 +29,6 @@
 * Italian style antipasti plate: http://www.jamieoliver.com/recipes/duck-recipes/italian-style-antipasti-plate/#SiFmBJpFp3Lt3uDM.97
 
 * Versatile meat ragù: http://www.jamieoliver.com/recipes/pork-recipes/versatile-meat-rag/#dWbxiuDAASg9ezU2.97
-
-* Cranberry & cinnamon swirl buns: http://www.jamieoliver.com/recipes/fruit-recipes/cranberry-amp-cinnamon-swirl-buns/#B9juGat3tXkqRGuD.97
 
 * Baked veggie samosas: http://www.jamieoliver.com/recipes/vegetables-recipes/baked-veggie-samosas/#sMkekMifU4IwkmHu.97
 
