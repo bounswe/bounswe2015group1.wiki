@@ -24,9 +24,9 @@
 
 | Step | Test Steps | Test Data | Expected Result | Actual Result | Status | Notes |
 |:-----|:-----------|:----------|:----------------|:--------------|:-------|:------|
-| 1 | Go to main page  | MainPageURL | See homepage for the user and a menu at the top | See homepage for the user and a menu at the top | -- | -- |
-| 2 | Click on Recipe  | RecipePageURL =  Recipe URL  | See the recipe  | Recipe is shown | -- | -- |
-| 3 |Click on Add Comment  | Comment = Rezil bir tarif | Comment is added | Comment is shown | -- | -- |
+| 1 | Go to main page  | MainPageURL | See homepage for the user and a menu at the top | See homepage for the user and a menu at the top | Done | -- |
+| 2 | Click on Recipe  | RecipePageURL =  Recipe URL  | See the recipe  | Recipe is shown | Done | -- |
+| 3 |Click on Add Comment  | Comment = Rezil bir tarif | Comment is added | Comment is shown | Done | -- |
 
 
 **Postconditions:**
