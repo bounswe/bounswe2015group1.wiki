@@ -295,8 +295,8 @@
 | 1 | Go to main page | Main page URL | See homepage for the user and a menu at the top | User show the login button at the right top of our web site and clicked it | successfull | user only cared login button didnt care that much about rest |
 | 2 | Go to login page  | login page URL | See login page which contains 2 text box which are user mail and pasword | user loged in | succesful | user already had saved ıd and pas on browser he used it |
 | 3 | Clicked on User Name   | Profile page URL | See profile page and profile informations | User saw his profile| successful | User directly started to search for create recipe button it was little hard to find for him evenhe is a regular for our web site |
-| 4 | Click add a new recipe buttom | Add a recipe page URL | See add recipe page | User saw the creating recipe page  | succesful | user easily understood the creating page |
-| 5 | User fills name, category, tags and ingredient fields and adds instructions. User clicks create button. | recipe name,tag, ingredient, instructions| The recipe is added to the database. User can see the new recipe under my recipes tab and other users can find the recipe using search methods.  | recipe created succesfuly but user had difficulty with understanding he created or not because he was still looking empty recipe creating page | partily succesful | user had diffucilty with ingredient units. |
+| 4 | Click add a new recipe buttom | Add a recipe page URL | See add recipe page | User saw the creating recipe page  | successful | user easily understood the creating page |
+| 5 | User fills name, category, tags and ingredient fields and adds instructions. User clicks create button. | recipe name,tag, ingredient, instructions| The recipe is added to the database. User can see the new recipe under my recipes tab and other users can find the recipe using search methods.  | recipe created successfuly but user had difficulty with understanding he created or not because he was still looking empty recipe creating page | partily successful | user had diffucilty with ingredient units. |
 
 
 **Postconditions:**
