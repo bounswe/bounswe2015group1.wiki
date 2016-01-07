@@ -1,5 +1,3 @@
-* Kebab recipe: http://www.food.com/recipe/adana-kebab-284886
-
 * Lentil Salad Recipe: http://allrecipes.com/recipe/14260/mediterranean-lentil-salad/?internalSource=staff%20pick&referringId=16692&referringContentType=recipe%20hub
 
 * Rib Eye Steaks with a Soy and Ginger Marinade: http://allrecipes.com/recipe/14624/rib-eye-steaks-with-a-soy-and-ginger-marinade/?internalSource=staff%20pick&referringId=475&referringContentType=recipe%20hub
