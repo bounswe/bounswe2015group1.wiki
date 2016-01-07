@@ -1,5 +1,3 @@
-* Kisir (Bulgur Wheat Salad): http://www.food.com/recipe/kisir-turkish-bulgur-wheat-salad-179433
-
 * Granola with fruits: http://www.jamieoliver.com/recipes/fruit-recipes/super-toasted-granola-with-chewy-fruit/#97rhZU4pqf0PWqJ7.97
 
 * Stuffed cabbage rolls: http://www.jamieoliver.com/recipes/vegetables-recipes/stuffed-cabbage-rolls/#mAwJ2xWUpomXVYr9.97
