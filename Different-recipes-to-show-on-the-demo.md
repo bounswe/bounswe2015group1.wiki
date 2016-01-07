@@ -60,6 +60,5 @@
 
 * Baklava: http://allrecipes.com/recipe/9454/baklava/
 
-* Imam Bayildi: http://www.food.com/recipe/imam-bayildi-25537
 
 
