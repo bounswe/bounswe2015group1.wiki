@@ -1,5 +1,3 @@
-* Roast Vegetable Salad (Vegan): http://www.jamieoliver.com/recipes/vegetables-recipes/roast-vegetable-salad/
-
 * Sesame seared salmon: http://www.jamieoliver.com/recipes/fish-recipes/sesame-seared-salmon/#cD7XMrQqXLqmCO2A.97
 
 * Granola with fruits: http://www.jamieoliver.com/recipes/fruit-recipes/super-toasted-granola-with-chewy-fruit/#97rhZU4pqf0PWqJ7.97
