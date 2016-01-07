@@ -40,8 +40,6 @@
 
 * Sweet Pumpkin: http://www.turkishfoodandrecipes.com/
 
-* Cacik: http://www.food.com/recipe/turkish-cacik-36126
-
 * Hummus: http://www.food.com/recipe/hummus-bi-tahina-turkish-hummus-6614
 
 * Turkish Cornbread: http://www.food.com/recipe/turkish-cornbread-16641
