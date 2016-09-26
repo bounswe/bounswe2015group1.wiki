@@ -1,4 +1,3 @@
-https://scontent-vie.xx.fbcdn.net/hphotos-xfp1/v/t1.0-9/72320_10151404308994380_339045770_n.jpg?oh=d1d9fbb39e75cb236e03d1b85c5dd34e&oe=55B0F8D1
 
 
 ## Education ##
@@ -10,7 +9,9 @@ Boğaziçi University Computer Engineering Department (2011-)
 ## Work Experience ##
 
 Summer Internship in OMSAN Lojistics
-
+VesLabs - Junior Software Engineer
+Alca Digital - Full-Stack Web Developer
+YapiKredi R&D Intern
 ### Personal Details ###
 
 **Date and Place of Birth:**
